@@ -46,8 +46,11 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12 pb-12 border-b border-gray-200/50 dark:border-white/10">
                     {/* Brand */}
                     <div className="lg:col-span-2">
-                        <img src="/eduanant-logo-full.svg" alt="EduAnant" width={1406} height={254} className="w-52 mb-5 dark:hidden" />
-                        <img src="/eduanant-logo-full-dark.svg" alt="EduAnant" width={1406} height={254} className="w-52 mb-5 hidden dark:block" />
+                        <div className="flex items-start mb-5">
+                            <img src="/eduanant-logo-full.svg" alt="EduAnant" width={1406} height={254} className="w-52 dark:hidden" />
+                            <img src="/eduanant-logo-full-dark.svg" alt="EduAnant" width={1406} height={254} className="w-52 hidden dark:block" />
+                            <sup aria-label="trademark" className="self-start -mt-0.5 ml-0.5 text-xs font-bold leading-none text-slate-500 dark:text-slate-400">™</sup>
+                        </div>
                         <p className="text-text-secondary text-sm leading-relaxed max-w-sm mb-5">
                             India's most complete school management application — built from scratch for Indian schools, by an Indian team.
                         </p>
@@ -141,7 +144,7 @@ export default function Footer() {
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-text-secondary">
                     <div className="flex items-center gap-3 flex-wrap justify-center sm:justify-start">
                         <span>
-                            © {year} EduAnant ·{' '}
+                            © {year} EduAnant™ ·{' '}
                             <a href="https://snapxtechnologies.com" target="_blank" rel="noopener noreferrer"
                                 className="hover:text-[var(--brand-cyan-deep)] transition-colors underline-offset-2 hover:underline">
                                 SNAPX TECHNOLOGIES LLP

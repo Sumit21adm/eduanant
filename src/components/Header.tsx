@@ -91,6 +91,7 @@ export default function Header() {
                             className="h-7 sm:h-8 lg:h-7 xl:h-10 w-auto object-contain dark:hidden" />
                         <img src="/eduanant-logo-full-dark.svg" alt="EduAnant" width={1406} height={254}
                             className="h-7 sm:h-8 lg:h-7 xl:h-10 w-auto object-contain hidden dark:block" />
+                        <sup aria-label="trademark" className="self-start -mt-0.5 -ml-1.5 text-[10px] font-bold leading-none text-slate-500 dark:text-slate-400">™</sup>
                     </Link>
 
                     {/* Desktop Nav */}
@@ -164,6 +165,7 @@ export default function Header() {
                             <Link to="/" onClick={() => setMobileOpen(false)} className="flex items-center shrink-0">
                                 <img src="/eduanant-logo-full.svg" alt="EduAnant" width={1406} height={254} className="h-7 w-auto object-contain dark:hidden" />
                                 <img src="/eduanant-logo-full-dark.svg" alt="EduAnant" width={1406} height={254} className="h-7 w-auto object-contain hidden dark:block" />
+                                <sup aria-label="trademark" className="self-start -mt-0.5 ml-0.5 text-[10px] font-bold leading-none text-slate-500 dark:text-slate-400">™</sup>
                             </Link>
                             <div className="flex items-center gap-1">
                                 <button type="button" onClick={toggleDarkMode}
